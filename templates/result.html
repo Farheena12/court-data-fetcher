@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Case Result</title>
+</head>
+<body>
+    <h2>Case Details</h2>
+    <p><strong>Parties:</strong> {{ parties }}</p>
+    <p><strong>Filing Date:</strong> {{ filing_date }}</p>
+    <p><strong>Next Hearing Date:</strong> {{ hearing_date }}</p>
+    <p><strong>Latest Order:</strong> <a href="{{ pdf_link }}" download>Download PDF</a></p>
+    <a href="/">Search another case</a>
+</body>
+</html>
